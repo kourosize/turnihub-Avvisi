@@ -1,9 +1,20 @@
 [
   {
-    "id": "2026-11-c",
-    "titolo": "",
-    "testo": "",
-    "dal": "2026-11-25",
-    "al": "2026-12-15"
+    "id": "2026-12-9",
+    "titolo": "Novità di questo aggiornamento",
+    "testo": "Novità nel Cambio turno - Ora puoi scegliere tra due modi, in cima al punto 2:
+
+Con la turnazione: scegli il giorno, il gruppo del collega e il suo turno da un elenco. L'app trova da sola il giorno prima e il giorno dopo e controlla che il riposo tra un turno e l'altro sia di almeno 9 ore. Non serve scambiarsi nessun codice.
+Con il codice del collega: funziona come prima, con il codice scambiato tra voi.
+
+Se il collega ha turni diversi dalla turnazione nei giorni vicini, per esempio perché ha già cambiato con qualcuno di un'altra turnazione, puoi correggerli dal riquadro apposito.
+
+Dopo aver firmato, tocca Conferma firma: il riquadro si blocca e scorrendo la pagina non rischi più di rovinarla. Per rifarla, tocca Cancella.
+
+Tutti i calcoli avvengono sul tuo telefono. L'app non carica turni, nomi o CID su nessun server. Il modulo lo prepari e lo invii tu.
+
+Attenzione: con il primo metodo i turni del collega sono quelli previsti dalla turnazione. Se ha fatto altri cambi, controllali prima di inviare la richiesta.",
+    "dal": "2026-12-9",
+    "al": "2026-12-31"
   }
 ]
